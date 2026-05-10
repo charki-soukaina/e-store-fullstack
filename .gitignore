@@ -1,0 +1,19 @@
+# Frontend React
+estore-frontend/node_modules/
+
+# Backend Spring Boot
+estore/target/
+estore/data/
+
+# Fichiers IntelliJ
+.idea/
+**/.idea/
+
+# Fichiers d'environnement sensibles
+.env
+estore-frontend/.env
+estore/.env
+
+# Fichiers de configuration locale sensibles
+estore/src/main/resources/application-local.properties
+estore/src/main/resources/application-local.properties.backup
